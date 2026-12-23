@@ -1,19 +1,17 @@
-#define BLYNK_TEMPLATE_ID "TMPL2bvf8XS1e"
+/* ================================================================
+   CONFIGURATION — SET YOUR OWN CREDENTIALS BEFORE UPLOADING
+   ================================================================ */
+#define BLYNK_TEMPLATE_ID "REPLACE_WITH_YOUR_TEMPLATE_ID"
 #define BLYNK_TEMPLATE_NAME "SMART HOME"
-#define BLYNK_AUTH_TOKEN "GoqAPGWBKPxU37Px-4muhRHfsY9ZpwTV"
+#define BLYNK_AUTH_TOKEN  "REPLACE_WITH_YOUR_BLYNK_AUTH_TOKEN"
 
 #include <ESP32Servo.h>
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
 
-// const char* ssid = "TT_2C98";
-// const char* ssid = "ahmed's A26";
-const char* ssid = "CSF7";
-
-
-// const char* password = "tsd1r2v39r";
-// const char* password = "xxx1234";
-const char* password = "CSF72023";
+/* Wi-Fi credentials — replace with your network SSID and password */
+const char* ssid     = "REPLACE_WITH_YOUR_SSID";
+const char* password = "REPLACE_WITH_YOUR_PASSWORD";
 
 
 
