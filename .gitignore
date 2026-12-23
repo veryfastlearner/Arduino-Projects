@@ -1,0 +1,31 @@
+# Arduino / ESP32 project .gitignore
+
+# Compiled binaries
+*.bin
+*.hex
+*.elf
+*.uf2
+*.hex
+*.eep
+*.o
+*.a
+
+# Arduino IDE
+*.hex.export
+*.bin.export
+build/
+.build/
+.arduinoIDE/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
